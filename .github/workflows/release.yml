@@ -1,0 +1,9 @@
+name: Release Google provider
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    uses: wormation/plugin-release-action/.github/workflows/release.yml@ecf39f48e04237d4299204f3b045e56f80c8e946 # v1.9.0

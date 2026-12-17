@@ -1,0 +1,14 @@
+id = "probe"
+version = "0.1.0"
+protocol = "0.3.0"
+kinds = ["probe.read"]
+requires_provider = "google@0.1.0#06a817e1e7bdbba2ab484c5ee389d51906f2abe294363b12bae87d37c098fa39"
+
+[execution."probe.read"]
+automatic_retry = false
+requires = ["http"]
+
+[[credential_bindings]]
+type = "calendar_read"
+kinds = ["probe.read"]
+required = true
